@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pt
+Task2_CarCounter/output/
+Task2_CarCounter/input/
